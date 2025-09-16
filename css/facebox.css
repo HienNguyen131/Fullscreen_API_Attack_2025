@@ -1,0 +1,50 @@
+#facebox {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2147483647; /* nổi lên trên mọi thứ */
+  text-align: left;
+}
+
+#facebox .popup {
+  position: relative;
+  border: 3px solid rgba(0,0,0,0);
+  border-radius: 5px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.4);
+}
+
+#facebox .fbx-content {
+  background:#fff;
+  color:#111;
+  width:370px;
+  padding:10px;
+  border-radius:4px;
+}
+
+
+
+#facebox .close {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  padding: 2px;
+  background: #fff;
+}
+#facebox .close img { opacity: .3; }
+#facebox .close:hover img { opacity: 1; }
+
+#facebox .loading,
+#facebox .image { text-align: center; }
+
+#facebox img { border: 0; margin: 0; }
+
+#facebox_overlay {
+  position: fixed;
+  inset: 0;
+  background-color: #000;
+  opacity: 0.2;
+  z-index: 2147483646;
+}
+
+.facebox_hide { z-index: -100; }
+.facebox_overlayBG { }
